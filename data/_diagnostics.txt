@@ -1,7 +1,7 @@
 arcline: 0
 energy-locals: 169 listed, 169 usable
 aurora: 20 listed, 20 usable
-origin: 3949 listed, 3949 usable
+origin: 3950 listed, 3950 usable
 agl: 1107 listed, 1107 usable
 energyaustralia: 1280 listed, 1280 usable
 engie: 2846 listed, 2846 usable
@@ -18,10 +18,10 @@ ovo-energy: 244 listed, 244 usable
 blue-nrg: 1336 listed, 1336 usable
 nectr: 284 listed, 284 usable
 dodo: 145 listed, 145 usable
-momentum: 1043 listed, 1043 usable
+momentum: 1174 listed, 1174 usable
 pacific-blue: 0
 tango: 199 listed, 199 usable
-globird: 610 listed, 610 usable
+globird: 592 listed, 592 usable
 lumo: 262 listed, 262 usable
 red-energy: 1824 listed, 1824 usable
 amber: 255 listed, 255 usable
