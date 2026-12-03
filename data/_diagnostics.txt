@@ -1,7 +1,7 @@
 arcline: 0
 energy-locals: 169 listed, 169 usable
 aurora: 20 listed, 20 usable
-origin: 3683 listed, 3683 usable
+origin: 3691 listed, 3691 usable
 agl: 1107 listed, 1107 usable
 energyaustralia: 1280 listed, 1280 usable
 engie: 2785 listed, 2785 usable
