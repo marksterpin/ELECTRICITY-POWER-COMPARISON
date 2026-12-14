@@ -15,7 +15,7 @@ covau: 405 listed, 405 usable
 next-business: 412 listed, 412 usable
 1st-energy: 422 listed, 422 usable
 ovo-energy: 244 listed, 244 usable
-blue-nrg: 1271 listed, 1271 usable
+blue-nrg: 1323 listed, 1323 usable
 nectr: 284 listed, 284 usable
 dodo: 145 listed, 145 usable
 momentum: 1212 listed, 1212 usable
