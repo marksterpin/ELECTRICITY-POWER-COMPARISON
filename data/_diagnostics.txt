@@ -1,7 +1,7 @@
 arcline: 0
 energy-locals: 169 listed, 169 usable
 aurora: 20 listed, 20 usable
-origin: 3699 listed, 3699 usable
+origin: 3698 listed, 3698 usable
 agl: 1041 listed, 1041 usable
 energyaustralia: 1172 listed, 1172 usable
 engie: 2665 listed, 2665 usable
@@ -15,7 +15,7 @@ covau: 405 listed, 405 usable
 next-business: 412 listed, 412 usable
 1st-energy: 422 listed, 422 usable
 ovo-energy: 244 listed, 244 usable
-blue-nrg: 1323 listed, 1323 usable
+blue-nrg: 1322 listed, 1322 usable
 nectr: 284 listed, 284 usable
 dodo: 145 listed, 145 usable
 momentum: 1212 listed, 1212 usable
