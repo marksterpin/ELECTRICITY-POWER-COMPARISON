@@ -1,12 +1,12 @@
 arcline: 0
 energy-locals: 169 listed, 169 usable
 aurora: 20 listed, 20 usable
-origin: 3698 listed, 3698 usable
+origin: 3746 listed, 3746 usable
 agl: 1041 listed, 1041 usable
 energyaustralia: 1172 listed, 1172 usable
 engie: 2665 listed, 2665 usable
 alinta: 666 listed, 666 usable
-sumo-power: 465 listed, 465 usable
+sumo-power: 383 listed, 383 usable
 kogan: 276 listed, 276 usable
 powershop: 504 listed, 504 usable
 actewagl: 221 listed, 221 usable
@@ -15,7 +15,7 @@ covau: 405 listed, 405 usable
 next-business: 412 listed, 412 usable
 1st-energy: 422 listed, 422 usable
 ovo-energy: 244 listed, 244 usable
-blue-nrg: 1322 listed, 1322 usable
+blue-nrg: 1345 listed, 1345 usable
 nectr: 284 listed, 284 usable
 dodo: 145 listed, 145 usable
 momentum: 1212 listed, 1212 usable
@@ -40,7 +40,7 @@ cpe-mascot: 0
 discover: 0
 ea-connect: 0
 evergy: 0
-flipped: 202 listed, 202 usable
+flipped: 152 listed, 152 usable
 flow-power: 444 listed, 444 usable
 future-x: 85 listed, 85 usable
 gee-energy: 108 listed, 108 usable

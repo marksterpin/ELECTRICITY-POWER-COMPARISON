@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-15T13:11:54.332Z",
+  "generated": "2026-12-16T07:56:32.168Z",
   "source": "AER / Victorian DEECA Energy Product Reference Data (CDR)",
   "partial": false,
-  "elapsedSeconds": 458,
-  "totalPlans": 19760,
+  "elapsedSeconds": 454,
+  "totalPlans": 19699,
   "states": {
     "ACT": 874,
-    "VIC": 7502,
+    "VIC": 7441,
     "TAS": 147,
     "QLD": 2516,
     "NSW": 7608,
