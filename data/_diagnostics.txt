@@ -21,7 +21,7 @@ dodo: 145 listed, 145 usable
 momentum: 1212 listed, 1212 usable
 pacific-blue: 0
 tango: 199 listed, 199 usable
-globird: 602 listed, 602 usable
+globird: 362 listed, 362 usable
 lumo: 298 listed, 298 usable
 red-energy: 3235 listed, 3235 usable
 amber: 332 listed, 332 usable
@@ -43,7 +43,7 @@ evergy: 0
 flipped: 272 listed, 272 usable
 flow-power: 444 listed, 444 usable
 future-x: 85 listed, 85 usable
-gee-energy: 129 listed, 129 usable
+gee-energy: 21 listed, 21 usable
 glow-power: 0
 humenergy: 0
 igeno: 0
