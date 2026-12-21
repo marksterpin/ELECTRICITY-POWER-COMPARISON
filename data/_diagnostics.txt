@@ -4,7 +4,7 @@ aurora: 20 listed, 20 usable
 origin: 3931 listed, 3931 usable
 agl: 1041 listed, 1041 usable
 energyaustralia: 1172 listed, 1172 usable
-engie: 2667 listed, 2667 usable
+engie: 2656 listed, 2656 usable
 alinta: 666 listed, 666 usable
 sumo-power: 617 listed, 617 usable
 kogan: 276 listed, 276 usable
@@ -21,7 +21,7 @@ dodo: 145 listed, 145 usable
 momentum: 1212 listed, 1212 usable
 pacific-blue: 0
 tango: 199 listed, 199 usable
-globird: 362 listed, 362 usable
+globird: 527 listed, 527 usable
 lumo: 298 listed, 298 usable
 red-energy: 3235 listed, 3235 usable
 amber: 332 listed, 332 usable
@@ -40,10 +40,10 @@ cpe-mascot: 0
 discover: 0
 ea-connect: 0
 evergy: 0
-flipped: 272 listed, 272 usable
+flipped: 252 listed, 252 usable
 flow-power: 444 listed, 444 usable
 future-x: 85 listed, 85 usable
-gee-energy: 21 listed, 21 usable
+gee-energy: 36 listed, 36 usable
 glow-power: 0
 humenergy: 0
 igeno: 0
