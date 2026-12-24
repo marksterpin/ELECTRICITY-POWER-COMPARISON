@@ -1,10 +1,10 @@
 arcline: 0
 energy-locals: 169 listed, 169 usable
 aurora: 20 listed, 20 usable
-origin: 3931 listed, 3931 usable
+origin: 3959 listed, 3959 usable
 agl: 1041 listed, 1041 usable
 energyaustralia: 1172 listed, 1172 usable
-engie: 3476 listed, 3476 usable
+engie: 2914 listed, 2914 usable
 alinta: 666 listed, 666 usable
 sumo-power: 617 listed, 617 usable
 kogan: 276 listed, 276 usable
